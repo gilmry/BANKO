@@ -129,3 +129,6 @@ Voir [SECURITY.md](SECURITY.md). Divulgation responsable : abuse@koprogo.com
 ## Licence
 
 BANKO est distribué sous licence **AGPL-3.0** — les modifications doivent rester open source, même en déploiement SaaS. Voir [LICENSE](LICENSE).
+
+
+> **Projet gelé le 2026-12-16.** Les GitHub Actions, Dependabot et ses alertes de sécurité sont désactivés pendant le jalon zéro ; rien n'est supprimé ni archivé. Reprise : sur décision du mainteneur en gate review, en rallumant Actions et Dependabot avant toute reprise du développement.
